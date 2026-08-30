@@ -1,0 +1,17 @@
+ecommerce_dbt:
+  target: dev
+
+  outputs:
+    dev:
+      type: snowflake
+      account: icoudbm-hd37036
+      user: OMAREHAB
+      password: Lethalweapon12
+      role: ACCOUNTADMIN
+
+      warehouse: DBT_WH
+      database: ANALYTICS_DB
+      schema: DBT_DEV
+      authenticator: snowflake
+
+      threads: 4

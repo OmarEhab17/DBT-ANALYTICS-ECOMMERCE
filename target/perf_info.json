@@ -1,0 +1,50 @@
+{
+    "path_count": 168,
+    "parsed_path_count": 5,
+    "static_analysis_path_count": 2,
+    "static_analysis_parsed_path_count": 1,
+    "is_partial_parse_enabled": true,
+    "is_static_analysis_enabled": true,
+    "read_files_elapsed": 0.04819339999812655,
+    "load_macros_elapsed": 0.0018943999966722913,
+    "parse_project_elapsed": 1.2356110000037006,
+    "patch_sources_elapsed": 2.0200001017656177e-05,
+    "process_manifest_elapsed": 0.006306100003712345,
+    "load_all_elapsed": 1.6611009999978705,
+    "projects": [
+        {
+            "project_name": "ecommerce_dbt",
+            "elapsed": 1.2354918999917572,
+            "parsers": [
+                {
+                    "parser": "model",
+                    "elapsed": 0.3362496000045212,
+                    "parsed_path_count": 2
+                },
+                {
+                    "parser": "snapshot",
+                    "elapsed": 0.29233129999920493,
+                    "parsed_path_count": 1
+                },
+                {
+                    "parser": "test",
+                    "elapsed": 0.6068881999963196,
+                    "parsed_path_count": 1
+                }
+            ],
+            "parsed_path_count": 4
+        },
+        {
+            "project_name": "dbt_snowflake",
+            "elapsed": 0,
+            "parsers": [],
+            "parsed_path_count": 0
+        },
+        {
+            "project_name": "dbt",
+            "elapsed": 0,
+            "parsers": [],
+            "parsed_path_count": 0
+        }
+    ]
+}

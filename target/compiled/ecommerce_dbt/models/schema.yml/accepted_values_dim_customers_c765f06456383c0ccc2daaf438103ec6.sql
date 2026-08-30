@@ -1,0 +1,22 @@
+
+    
+    
+
+with all_values as (
+
+    select
+        region as value_field,
+        count(*) as n_records
+
+    from ANALYTICS_DB.DBT_DEV_marts.dim_customers
+    group by region
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'NORTH AMERICA','EUROPE','ASIA','SOUTH AMERICA','OCEANIA'
+)
+
+
